@@ -1,4 +1,4 @@
-#Digital-Phase-Locked-Loop-DPLL-Verilog-RTL-Modeling-Simulation
+# Digital-Phase-Locked-Loop-DPLL-Verilog-RTL-Modeling-Simulation
 
 A fully digital Phase-Locked Loop written in **Verilog HDL** and verified through functional simulation in **Xilinx Vivado**. The design synchronizes a generated clock to a reference clock using a Phase/Frequency Detector, a Proportional-Integral digital loop filter, and a Numerically Controlled Oscillator.
 
